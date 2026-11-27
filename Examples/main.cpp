@@ -50,9 +50,7 @@
         z = v->z;                 \
     }                             \
 
-#include <imgizmo.h>
-
-#include "imgizmo_internal.h"
+#include "imgizmo.h"
 
 #define IMGUI_DEFINE_MATH_OPERATORS
 
@@ -345,7 +343,7 @@ int main(int argc, char** argv) {
                 ImGui::ShowDemoWindow(&showDemoWindow);
             }
 
-            if(ImGizmo::Begin("ImGizmo Space", glm::value_ptr(view), glm::value_ptr(proj)))
+            if(ImGizmo::BeginSpace("ImGizmo Space", glm::value_ptr(view), glm::value_ptr(proj)))
             {
                 //ImGizmo::PushPosition();
                 //ImGizmo::PushRotation();
@@ -355,10 +353,10 @@ int main(int argc, char** argv) {
 
                 float x1 = 0;
 
-                ImGizmo::GizmoTranslate("test", &x1, &x1, &x1);
+                //ImGizmo::GizmoTranslate("test", &x1, &x1, &x1);
                 //ImGizmo::Rotate();
                 //ImGizmo::Scale();
-                ImGizmo::End();
+                ImGizmo::EndSpace();
             }
 
             ImGui::SetWindowSize({300.f , 400.f});

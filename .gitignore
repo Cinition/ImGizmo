@@ -1,6 +1,8 @@
 # Xmake cache
 Examples/.xmake/
 Examples/build/
+.xmake/
+build/
 
 # MacOS Cache
 Examples/.DS_Store
@@ -11,3 +13,4 @@ Examples/.cache
 # Random Files and Folder
 .idea
 Examples/compile_commands.json
+compile_commands.json
